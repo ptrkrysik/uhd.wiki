@@ -13,9 +13,11 @@ Decompress it and copy to an SD card:
 The card should boot Linux on your ZCU111. At first MPM daemon will fail as it won't be able to recognize on what kind of USRP it works. For this information it reads ZCU111's EEPROM. Normally it contains board name and its serial number. On newer ZCU111s it can also contain MAC address. I repurposed it to store standard USRP motherboard constants.
 
 You need to backup content of the EEPROM in case you want to restore it (this shouldn't be necessary to run other projects but you newer know). For this you'll need to be able to execute commands on the boards i.e. through serial port by connecting to JTAG microusb port:
+
 `picocom -b 115200 /dev/ttyUSB1`
 
 login to the board (user 'root') and execute:
+
 `cat eeprom-path mb_eeprom > ~/original_zcu111_eeprom`
 
 You can later copy the file from SD card to your PC or download it through sftp and verify the content.
