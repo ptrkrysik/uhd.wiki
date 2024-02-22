@@ -1,4 +1,4 @@
-# Instruction for installation of X411:
+# Instruction for installation of X411
 
 Download compressed [SD card image](https://ln5.sync.com/dl/74b89ad40/agskczj7-2avjm65x-pabc3trq-jx7k9jyx) (or build it - the instructions are on my meta-ettus fork wiki page)
 
