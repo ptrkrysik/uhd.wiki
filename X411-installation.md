@@ -3,6 +3,7 @@
 Download compressed [SD card image](https://ln5.sync.com/dl/74b89ad40/agskczj7-2avjm65x-pabc3trq-jx7k9jyx) (or build it - the instructions are on my meta-ettus fork wiki page)
 
 Decompress it and copy to an SD card:
+
 `pbzip2 -d gnuradio-image-ni-titanium-rev1-mender-20230531193908.sdimg.bz2`
 `dd if=gnuradio-image-ni-titanium-rev1-mender-20230531193908.sdimg of=/dev/mmcblk0 bs=4M`
 
@@ -71,6 +72,7 @@ source ${YOUR_PREFIX_PATH}/setup_env.sh
 Now configure network interfaces. First you can try to connect through 1Gb link. This interface of x411 obtains address from DHCP server. You can run ifconfig on the board through serial console to find out what value of the IP is set currently on eth0.
 
 After that you can try executing:
+
 `uhd_find_devices`
 
 and
