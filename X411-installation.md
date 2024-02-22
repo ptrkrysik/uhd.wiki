@@ -3,10 +3,10 @@
 Download compressed [SD card image](https://ln5.sync.com/dl/74b89ad40/agskczj7-2avjm65x-pabc3trq-jx7k9jyx) (or build it - the instructions are on my meta-ettus fork wiki page)
 
 Decompress it and copy to an SD card:
-
-`pbzip2 -d gnuradio-image-ni-titanium-rev1-mender-20230531193908.sdimg.bz2`
-
-`dd if=gnuradio-image-ni-titanium-rev1-mender-20230531193908.sdimg of=/dev/mmcblk0 bs=4M`
+```
+pbzip2 -d gnuradio-image-ni-titanium-rev1-mender-20230531193908.sdimg.bz2
+dd if=gnuradio-image-ni-titanium-rev1-mender-20230531193908.sdimg of=/dev/mmcblk0 bs=4M
+```
 
 (mmcblk0 is example, put name of your SD card device there)
 
