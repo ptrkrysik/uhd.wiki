@@ -12,7 +12,7 @@ dd if=gnuradio-image-ni-titanium-rev1-mender-20230531193908.sdimg of=/dev/mmcblk
 
 The card should boot Linux on your ZCU111. At first MPM daemon will fail as it won't be able to recognize on what kind of USRP it works. For this information it reads ZCU111's EEPROM. Normally it contains board name and its serial number. On newer ZCU111s it can also contain MAC address. I repurposed it to store standard USRP motherboard constants.
 
-You need to backup content of the EEPROM in case you want to restore it (this shouldn't be necessary to run other projects but you newer know). For this you'll need to be able to execute commands on the boards i.e. through serial port by connecting to JTAG microusb port:
+You need to backup content of the EEPROM in case you want to restore it. This shouldn't be necessary to run other projects but you never know. For this you'll need to be able to execute commands on the boards i.e. through serial port, by connecting to JTAG Micro USB port:
 
 `picocom -b 115200 /dev/ttyUSB1`
 
@@ -48,7 +48,7 @@ Device Address:
 ```
 
 
-You'll also need to compile my version of UHD and install it on your PC. There are some changes on the host side that need to be added. I.e. support for frequency tuning without analog fron-end but with use of builtin digital mixers or support for ZCU111's clocking chips. Do:
+You'll also need to compile my version of UHD and install it on your PC. There are some changes on the host side that need to be added. I.e. support for frequency tuning without analog fron-end, but with use of builtin digital mixers or support for ZCU111's clocking chips. Do:
 ```
 git clone https://github.com/ptrkrysik/uhd.git
 YOUR_PREFIX_PATH=~/prefix
